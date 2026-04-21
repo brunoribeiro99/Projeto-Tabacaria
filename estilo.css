@@ -1,0 +1,308 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+:root {
+    --clr: #0a0a0a;
+    --neon: #e21515;
+    --card-bg: #141414;
+    --glass: rgba(255, 255, 255, 0.05);
+}
+
+body {
+    background: var(--clr);
+    color: #ffffff;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    width: 100%;
+    background: var(--glass);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.topo-cabecalho {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.logo img {
+    height: 200px;
+    transition: 0.3s;
+}
+
+.barra-pesquisa form {
+    display: flex;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 50px;
+    padding: 10px 10px 10px 20px;
+    width: 400px;
+    margin-right: 50px;
+    margin-left: 10px;
+}
+
+.barra-pesquisa input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #fff;
+    width: 100%;
+}
+
+.barra-pesquisa button {
+    background: var(--neon);
+    color: #fff;
+    border: none;
+    padding: 8px 22px;
+    border-radius: 50px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.navegacao {
+    width: 390px;
+    height: 65px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+}
+
+.navegacao ul {
+    display: flex;
+    width: 390px;
+    padding: 0;
+    margin: 0;
+}
+
+.navegacao ul li {
+    list-style: none;
+    position: relative;
+    width: 78px;
+    height: 65px;
+    z-index: 1;
+}
+
+.navegacao ul li a {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+}
+
+.navegacao ul li a span[class^="icone"],
+.navegacao ul li a .iconhome,
+.navegacao ul li a .iconelogin,
+.navegacao ul li a .iconeauto,
+.navegacao ul li a .iconeproduto,
+.navegacao ul li a .iconeimg {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 65px;
+    font-size: 1.5rem;
+    color: rgba(255, 255, 255, 0.5);
+    transition: 0.5s;
+    z-index: 2;
+}
+
+.navegacao ul li.listaativo a span[class^="icone"],
+.navegacao ul li.listaativo a [class^="icon"],
+.navegacao ul li.listaativo a .iconhome,
+.navegacao ul li.listaativo a .iconelogin,
+.navegacao ul li.listaativo a .iconeauto,
+.navegacao ul li.listaativo a .iconeproduto,
+.navegacao ul li.listaativo a .iconeimg {
+    transform: translateY(-30px) translateX(2px);
+    color: #fff;
+    opacity: 1;
+}
+
+.navegacao ul li a .texto {
+    position: absolute;
+    color: #fff;
+    font-weight: 600;
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    opacity: 0;
+    transform: translateY(18px);
+    transition: 0.5s;
+    white-space: nowrap;
+}
+
+.navegacao ul li.listaativo a .texto {
+    opacity: 1;
+    transform: translateY(16px);
+}
+
+.indicador {
+    position: absolute;
+    top: -50%;
+    width: 65px;
+    height: 65px;
+    background: var(--neon);
+    border-radius: 50%;
+    border: 6px solid var(--clr);
+    transition: 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    box-shadow: 0 0 20px rgba(226, 21, 21, 0.5);
+    left: 6.5px;
+}
+
+.navegacao ul li:nth-child(1).listaativo ~ .indicador { transform: translateX(calc(78px * 0)); }
+.navegacao ul li:nth-child(2).listaativo ~ .indicador { transform: translateX(calc(78px * 1)); }
+.navegacao ul li:nth-child(3).listaativo ~ .indicador { transform: translateX(calc(78px * 2)); }
+.navegacao ul li:nth-child(4).listaativo ~ .indicador { transform: translateX(calc(78px * 3)); }
+.navegacao ul li:nth-child(5).listaativo ~ .indicador { transform: translateX(calc(78px * 4)); }
+
+.indicador::before,
+.indicador::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    width: 20px;
+    height: 20px;
+    background: transparent;
+}
+
+.indicador::before {
+    left: -22px;
+    border-top-right-radius: 20px;
+    box-shadow: 1px -10px 0 0 var(--clr);
+}
+
+.indicador::after {
+    right: -22px;
+    border-top-left-radius: 20px;
+    box-shadow: -1px -10px 0 0 var(--clr);
+}
+
+.banner-promocao {
+    padding: 30px 5%;
+    display: flex;
+    justify-content: center;
+}
+
+.banner-promocao img {
+    max-width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.banner-marcas {
+    text-align: center;
+    padding: 40px 5%;
+    background: #0d0d0d;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.lista-marcas {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 30px;
+}
+
+.lista-marcas img {
+    height: 45px;
+    opacity: 0.5;
+    filter: grayscale(1) invert(1);
+    transition: 0.3s;
+}
+
+.secao-produtos {
+    padding: 60px 8%;
+}
+
+.grade-produtos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.item-produto {
+    background: var(--card-bg);
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.item-produto:hover {
+    border-color: var(--neon);
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+}
+
+.item-produto img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.item-produto h4 {
+    font-size: 1rem;
+    margin-bottom: 10px;
+    color: #ccc;
+}
+
+.item-produto .preco {
+    color: var(--neon);
+    font-weight: 700;
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+}
+
+.item-produto button {
+    width: 100%;
+    background: transparent;
+    color: #fff;
+    border: 2px solid var(--neon);
+    padding: 12px;
+    border-radius: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.4s;
+    position: relative;
+    overflow: hidden;
+}
+
+.item-produto button:hover {
+    background: var(--neon);
+    box-shadow: 0 0 20px var(--neon);
+    color: #fff;
+}

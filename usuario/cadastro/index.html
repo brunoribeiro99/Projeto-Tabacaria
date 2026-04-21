@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro | Sua Tabacaria</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <header>
+        <div class="topo-cabecalho">
+            <div class="logo">
+                <a href="../../index.html"><img src="../../logo.png" alt="Logo Tabacaria"></a>
+            </div>
+            
+            <div class="barra-pesquisa">
+                <form action="/buscar" method="GET">
+                    <input type="text" name="q" placeholder="O que você está procurando?">
+                    <button type="submit">Buscar</button>
+                </form>
+            </div>
+        </div>
+
+        <nav>
+            <div class="navegacao">
+                <ul>
+                    <li class="lista">
+                        <a href="../../index.html">
+                            <span class="iconhome"><ion-icon name="home"></ion-icon></span>
+                            <span class="texto">Home</span>
+                        </a>
+                    </li>
+                    <li class="lista">
+                        <a href="#">
+                            <span class="iconeauto"><ion-icon name="id-card"></ion-icon></span>
+                            <span class="texto">Autoatendimento</span>
+                        </a>
+                    </li>
+                    <li class="lista listaativo">
+                        <a href="../login/index.html">
+                            <span class="iconelogin"><ion-icon name="person"></ion-icon></span>
+                            <span class="texto">Login</span>
+                        </a>
+                    </li>
+                    <li class="lista">
+                        <a href="#">
+                            <span class="iconeproduto"><ion-icon name="bag-handle"></ion-icon></span>
+                            <span class="texto">Produtos</span>
+                        </a>
+                    </li>
+                    <li class="lista">
+                        <a href="#">
+                            <span class="iconeimg"><ion-icon name="call"></ion-icon></span>
+                            <span class="texto">Contato</span>
+                        </a>
+                    </li>
+                    <div class="indicador"></div>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container-login">
+            <div class="card-login" style="max-width: 600px;"> <div class="login-header">
+                    <h2>Cadastre-se <span>Aqui</span></h2>
+                    <p>Preencha os campos abaixo para criar sua conta</p>
+                </div>
+
+                <form id="form-cadastro">
+                    <div class="input-grupo">
+                        <input id="nome" type="text" required>
+                        <label>Nome Completo</label>
+                        <span class="linha-fundo"></span>
+                    </div>
+
+                    <div class="input-grupo">
+                        <input id="email" type="email" required>
+                        <label>E-mail</label>
+                        <span class="linha-fundo"></span>
+                    </div>
+
+                    <div style="display: flex; gap: 20px;">
+                        <div class="input-grupo" style="flex: 1;">
+                            <input id="cpf" type="text" required>
+                            <label>CPF</label>
+                            <span class="linha-fundo"></span>
+                        </div>
+                        <div class="input-grupo" style="flex: 1;">
+                            <input id="tel" type="text" required>
+                            <label>Telefone</label>
+                            <span class="linha-fundo"></span>
+                        </div>
+                    </div>
+
+                    <div style="display: flex; gap: 20px;">
+                        <div class="input-grupo" style="flex: 1;">
+                            <input id="senha" type="password" required>
+                            <label>Senha</label>
+                            <span class="linha-fundo"></span>
+                        </div>
+                        <div class="input-grupo" style="flex: 1;">
+                            <input id="confirmar" type="password" required>
+                            <label>Confirmar Senha</label>
+                            <span class="linha-fundo"></span>
+                        </div>
+                    </div>
+
+                    <div class="input-grupo">
+                        <input id="cep" type="text" required>
+                        <label>CEP</label>
+                        <span class="linha-fundo"></span>
+                    </div>
+
+                    <button type="submit" class="btn-login">Finalizar Cadastro</button>
+
+                    <div class="login-footer">
+                        <p>Já possui uma conta?</p>
+                        <p><a href="../login/index.html">Entre aqui</a></p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Nome da Sua Tabacaria - Todos os direitos reservados.</p>
+    </footer>
+
+    <script src='https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js'></script>
+    <script src='https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js'></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

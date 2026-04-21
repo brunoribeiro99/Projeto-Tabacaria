@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Sua Tabacaria</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <header>
+        <div class="topo-cabecalho">
+            <div class="logo">
+                <img src="../../logo.png" alt="Logo Tabacaria">
+            </div>
+            
+            <div class="barra-pesquisa">
+                <form action="/buscar" method="GET">
+                    <input type="text" name="q" placeholder="O que você está procurando?">
+                    <button type="submit">Buscar</button>
+                </form>
+            </div>
+        </div>
+
+        <nav>
+            <div class="navegacao">
+                <ul>
+                    <li class="lista">
+                        <a href="../../index.html">
+                            <span class="iconhome">
+                                <ion-icon name="home"></ion-icon>
+                            </span>
+                            <span class="texto">Home</span>
+                        </a>
+                    </li>
+                    <li class="lista">
+                        <a href="#">
+                            <span class="iconeauto">
+                                <ion-icon name="id-card"></ion-icon>
+                            </span>
+                            <span class="texto">Autoatendimento</span>
+                        </a>
+                    </li>
+                    <li class="lista listaativo">
+                        <a href="#">
+                            <span class="iconelogin">
+                                <ion-icon name="person"></ion-icon>
+                            </span>
+                            <span class="texto">Login</span>
+                        </a>
+                    </li>
+                    <li class="lista">
+                        <a href="#">
+                            <span class="iconeproduto">
+                                <ion-icon name="bag-handle"></ion-icon>
+                            </span>
+                            <span class="texto">Produtos</span>
+                        </a>
+                    </li>
+                    <li class="lista">
+                        <a href="#">
+                            <span class="iconeimg">
+                                <ion-icon name="call"></ion-icon>
+                            </span>
+                            <span class="texto">Contato</span>
+                        </a>
+                    </li>
+                    
+                    <div class="indicador"></div>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container-login">
+            <div class="card-login">
+                <div class="login-header">
+                    <h2>Bem-vindo de <span>Volta</span></h2>
+                    <p>Entre com seus dados para continuar</p>
+                </div>
+
+                <form>
+                    <div class="input-grupo">
+                        <input type="text" required>
+                        <label>Usuário ou E-mail</label>
+                        <span class="linha-fundo"></span>
+                    </div>
+
+                    <div class="input-grupo">
+                        <input type="password" required>
+                        <label>Senha</label>
+                        <span class="linha-fundo"></span>
+                    </div>
+
+                    <div class="link-util">
+                        <a href="#">Esqueceu a senha?</a>
+                    </div>
+
+                    <button type="submit" class="btn-login">Entrar</button>
+<div class="login-footer">
+    <p>Ainda não tem conta?</p>
+    <a href="../cadastro/index.html">Crie sua conta agora </a>
+</div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Nome da Sua Tabacaria - Todos os direitos reservados.</p>
+    </footer>
+
+    <script src='https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js'></script>
+    <script src='https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js'></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
